@@ -1,0 +1,1403 @@
+[
+ {
+  "id": "UC",
+  "name": "Urban Climate Modeling",
+  "heading": "Multiscale Urban Climate Modeling, Indoor–Outdoor Coupling and Building Energy Integration",
+  "intro": [
+   "This research theme aims to advance the understanding, modeling and prediction of urban climate processes under present and future climate conditions, with a focus on extreme heat, flooding and their interactions. Combining regional climate modeling, high-resolution urban microclimate simulations, subsurface and building physics, vegetation modeling and machine learning, the research investigates climate hazards and vulnerabilities across urban neighborhoods.",
+   "Particular attention is given to the interactions between the atmosphere, buildings, vegetation, soil and subsurface, including the coupling between outdoor urban microclimates and indoor building environments. This multiscale perspective enables the investigation of cascading effects between outdoor conditions, building thermal performance, indoor comfort and energy demand. It also supports the development and assessment of integrated adaptation and mitigation strategies that combine nature-based, passive and engineered solutions, while reducing reliance on energy-intensive air conditioning and heat pump systems through improved building–environment interactions and cascading energy approaches.",
+   "Machine learning approaches are further explored to support urban microclimate nowcasting and short-term prediction, combining real-time observations, weather forecasts and high-resolution simulations to provide timely, neighborhood-scale information for climate-resilient urban planning, building design and energy management."
+  ],
+  "positions": [
+   {
+    "id": "UC1",
+    "theme": "UC",
+    "type": "PhD or Postdoc",
+    "title": "Future Urban Climate, Extreme Events and Urban Heat Islands",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Climate change is expected to alter the intensity, duration and frequency of extreme heat and precipitation events. These changes may be particularly pronounced in urban areas, where the urban heat island effect interacts with regional climate conditions, urban morphology and land use. Understanding how these hazards will evolve is essential for anticipating future risks and developing effective climate adaptation strategies."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates how climate change will affect urban climate hazards, particularly extreme heat and precipitation, and how these risks may evolve under future climate conditions. This project will use regional climate simulations to investigate long-term changes in extreme events and urban heat island characteristics. It will establish future climate scenarios and boundary conditions for subsequent high-resolution neighborhood-scale studies, providing a link between regional climate change and urban microclimate processes."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Analyze future regional climate simulations from the Global Environmental Multiscale (GEM) model under different greenhouse gas emission scenarios.",
+         "Investigate projected changes in the intensity, duration and frequency of extreme heat and precipitation events in Montreal and other Canadian cities.",
+         "Quantify changes in urban heat island intensity, spatial extent and temporal characteristics under future climate conditions.",
+         "Assess the spatial probability and severity of heat and flooding hazards across urban neighborhoods under present and future climate conditions.",
+         "Characterize neighborhood vulnerability by considering urban morphology, population characteristics, socioeconomic conditions and access to adaptive resources.",
+         "Develop integrated risk assessments by combining hazard probability and severity with neighborhood vulnerability to identify areas at greatest risk from extreme heat and flooding, including their combined impacts.",
+         "Develop representative future climate scenarios and forcing conditions for subsequent high-resolution urban microclimate and compound heat–flooding simulations."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be carried out within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, in collaboration with Professor Laxmi Sushama at McGill University, whose research focuses on regional climate modeling and climate change, and Professor Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment. The project will also involve Dr. Christopher Holst at Karlsruhe Institute of Technology (KIT), whose expertise includes urban meteorology, atmospheric boundary-layer observations, and urban climate modeling."
+       },
+       {
+        "p": "The precise scope and organization of the collaboration will be discussed. Depending on the research activities and collaborative agreements between the participating institutions, the candidate may be based at Université de Sherbrooke or at a collaborating institution, or may require scientific missions to collaborating institutions."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Atmospheric sciences, climatology or meteorology.",
+         "Mechanical, civil or environmental engineering.",
+         "Applied physics or environmental sciences.",
+         "Another closely related discipline with relevant computational and modeling experience."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience or strong interest in regional climate modeling, climate change projections and the analysis of extreme weather events.",
+         "Experience with climate model simulations and large-scale climate datasets, preferably including high-resolution regional climate simulations.",
+         "Strong programming and scientific data-processing skills, preferably Python.",
+         "Knowledge of atmospheric physics, climatology, meteorology or land–atmosphere interactions.",
+         "Interest in urban climate, urban heat islands and the interactions between regional climate change and urban environments.",
+         "Experience with statistical analysis of climate data, extreme-value analysis or climate scenario development is an asset.",
+         "Motivation to work across atmospheric sciences, climate modeling and engineering.",
+         "Strong analytical, communication and problem-solving skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UC2",
+    "theme": "UC",
+    "type": "PhD or Postdoc",
+    "title": "Compound Urban Heat and Flooding: Neighborhood-Scale Modeling and Mitigation",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Urban areas are increasingly exposed to extreme heat and intense rainfall. These hazards are interconnected: urban surfaces, vegetation, soil moisture and drainage systems influence both the urban heat balance and the movement, infiltration and storage of water. Adaptation strategies therefore need to consider heat and flooding together, rather than addressing them as separate risks."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates how climate change affects urban heat and flooding risks and how integrated adaptation strategies can mitigate these hazards. This project will combine high-resolution neighborhood-scale modeling of urban heat and flooding to investigate compound climate risks and evaluate how integrated adaptation measures can reduce exposure to both hazards. Montreal will serve as the initial case study, using present-day and future climate scenarios and boundary conditions developed through regional climate modeling activities at the Chair. The research will subsequently be extended to other cities. Particular attention will be given to the role of vegetation, water-sensitive urban design and innovative porous materials developed within the Chair in mitigating both heat and flooding."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Conduct high-resolution urban microclimate simulations at neighborhood scale to assess the impacts of extreme heat and intense rainfall on pedestrian heat stress and flood risk, respectively. Assess the water balance during extreme rain, including wind-driven rain, water infiltration in soil, water storage and possible runoff. Explore potential coupling with shallow-water flow and urban sewer network models to better assess surface flooding, drainage capacity and interactions between overland flow and sewer systems.",
+         "Assess the cooling and water-management potential of urban vegetation, including trees and green roofs, through shading, evapo-transpirative cooling, rainfall interception and temporary water storage on foliage, and soil moisture retention in the tree roots. Assess how these processes jointly contribute to heat mitigation and stormwater retention.",
+         "Assess the hygrothermal performance of porous pavements and innovative porous materials developed within the Chair, focusing on water absorption and storage, evaporation and evaporative cooling. Investigate smart and controlled wetting strategies during heatwaves to enhance evaporative cooling and reduce surface and near-surface air temperatures. Consider how water storage and infiltration capacity can also contribute to flood mitigation.",
+         "Investigate integrated neighborhood-scale stormwater management by quantifying the infiltration and storage capacity required from porous pavements and other temporary water-storage areas to limit runoff and peak discharge during extreme rainfall reducing the risk of surface flooding and sewer loading. Explore how these water-storage systems can also provide water for evaporative cooling during subsequent hot periods.",
+         "Evaluate synergies and trade-offs between integrated heat- and flood-mitigation measures under present and future climate conditions, linking modeled hazards to human exposure and identifying neighborhoods and population groups particularly vulnerable to compound events. Identify multifunctional nature-based and engineered solutions that simultaneously reduce heat exposure and flood risk. Optimize the design and combination of nature-based and engineered solutions to balance and maximize heat mitigation and flood-risk reduction at the neighborhood scale"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be carried out within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) in collaboration with Professor Laxmi Sushama (McGill), holder of the Trottier Chair in Sustainability in Engineering and Design, whose research focuses on regional climate modeling, climate change and extreme events, and Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment. The climate forcing and boundary conditions for the neighborhood-scale simulations will be provided by complementary regional climate research conducted within the Chair. The research may also connect with complementary expertise in urban hydrology and water-cycle processes at Université de Sherbrooke and collaborating institutions."
+       },
+       {
+        "p": "The precise scope and organization of the collaboration will be discussed. Depending on the research activities and collaborative agreements between the participating institutions, the PhD/Postdoc may be based at Université de Sherbrooke or at a collaborating institution."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Mechanical, civil or environmental engineering.",
+         "Building physics, urban physics or applied physics.",
+         "Atmospheric sciences, environmental sciences or urban climate.",
+         "Another closely related discipline with relevant computational and modeling experience."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience or strong interest in urban microclimate modeling, computational fluid dynamics (CFD) or environmental simulations.",
+         "Knowledge of heat and mass transfer, fluid mechanics, urban climate or urban hydrology.",
+         "Interest in coupled heat and water processes, including evaporation, transpiration, infiltration and stormwater management.",
+         "Strong programming and scientific data-processing skills, preferably Python and C++.",
+         "Experience with numerical modeling and scientific data analysis.",
+         "Interest in climate adaptation, urban planning and the interactions between urban form, climate and environmental processes.",
+         "Motivation to work across engineering, physical sciences and interdisciplinary urban climate research.",
+         "Strong analytical, communication and problem-solving skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UC3",
+    "theme": "UC",
+    "type": "PhD or Postdoc",
+    "title": "Urban Surface–Subsurface Interactions: Heat, Water and Climate Resilience",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Urban climate processes do not stop at the ground surface. Heat is continuously exchanged between the atmosphere, urban surfaces and the subsurface. These interactions can intensify pedestrian heat stress above ground while increasing temperatures in underground constructions and infrastructure, such as garages, tunnels and district heating systems. Subsurface heat sources, including underground infrastructure and groundwater warming, can further contribute to elevated underground temperatures. Moisture processes are equally important: rainfall, infiltration, soil moisture and vegetation influence surface temperatures and the urban energy balance, while urban warming also affects subsurface thermal and hydrological conditions."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates pedestrian heat stress during extreme heat events, including the interactions between the urban atmosphere, built environment, vegetation, soil and subsurface processes. Within this context, this project will investigate the two-way interactions between above-ground urban climate and subsurface heat and water transport, focusing on heat exchange, underground heat sources, groundwater temperature, rainfall, soil moisture and vegetation. The aim is to understand how these coupled processes influence pedestrian heat stress and underground temperatures, and to identify opportunities for integrated urban climate adaptation."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Develop a coupled modeling framework for heat and water transport across the urban surface and subsurface domains, linking above-ground urban microclimate with underground thermal and hydrological processes.",
+         "Investigate the influence of rainfall, infiltration and soil moisture dynamics on surface energy balance, pedestrian heat stress and urban microclimate.",
+         "Quantify the interactions between vegetation, evapotranspiration, surface temperatures and subsurface water and heat transport.",
+         "Assess the two-way interactions between above-ground urban warming and subsurface thermal conditions, including the influence of underground heat sources and groundwater temperature, under present and future climate conditions.",
+         "Investigate how urban morphology, underground infrastructure and urban design influence heat and water exchanges between the surface and subsurface.",
+         "Evaluate how integrated adaptation measures can simultaneously mitigate above-ground heat and subsurface warming while improving urban water management.",
+         "Identify potential synergies and trade-offs between above-ground heat mitigation, water management and the reduction of subsurface urban warming."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be carried out within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, in collaboration with Professor Alessandro Rotta Loria at Northwestern University, Illinois, USA, whose research focuses on geomechanics and the interactions between the built environment and the subsurface, and Professor Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment. The project will also involve Dr. Susanne Benz at Karlsruhe Institute of Technology (KIT), whose research focuses on urban heat, groundwater temperatures and subsurface heat recycling. The collaboration will bring together complementary expertise in above-ground urban climate processes, building physics, heat and moisture transfer, geomechanics and subsurface heat and water transport to investigate the coupled behavior of urban environments."
+       },
+       {
+        "p": "The precise scope and organization of the collaboration will be discussed. Depending on the research activities and collaborative agreements between the participating institutions, the PhD/Postdoc, based at Université de Sherbrooke, may require scientific missions at collaborating institutions."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Mechanical, civil, environmental or geotechnical engineering.",
+         "Building physics, applied physics or environmental sciences.",
+         "Hydrology, hydrogeology or related water and earth sciences.",
+         "Another closely related discipline with relevant computational modeling or experimental research experience."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience or strong interest in heat and moisture transfer, urban climate modeling, subsurface heat transport or coupled thermal–hydrological processes.",
+         "Knowledge of heat transfer, fluid mechanics, soil physics, porous media or geomechanics.",
+         "Interest in interactions between above-ground urban climate, underground infrastructure and groundwater systems.",
+         "Experience with numerical modeling, computational fluid dynamics (CFD) or multiphysics simulations is an asset.",
+         "Strong programming and scientific data-processing skills, preferably Python and C++.",
+         "Interest in urban climate adaptation, pedestrian heat stress and sustainable urban infrastructure.",
+         "Strong analytical, communication and problem-solving skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UC4",
+    "theme": "UC",
+    "type": "PhD or Postdoc",
+    "title": "Outdoor–Indoor Climate Coupling: Thermal Comfort and Cooling Energy in a Changing Climate",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Extreme heat affects both outdoor and indoor thermal comfort, with the two environments being closely interconnected. Outdoor conditions influence indoor temperatures and cooling demands through incoming solar radiation, inlet air temperature of AC system, wind and ventilation. Conversely, buildings reject waste heat from air-conditioning systems and heat pumps into the urban environment, potentially intensifying outdoor heat exposure. Understanding these two-way interactions is essential for developing effective adaptation and mitigation strategies that improve indoor and outdoor thermal comfort while reducing cooling energy demand."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates how climate change affects urban thermal environments and how integrated adaptation strategies can mitigate heat risks. The research will connect urban microclimate modeling with building physics and building energy performance, considering both the benefits and potential trade-offs of outdoor adaptation measures for indoor thermal comfort and cooling energy demand."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Develop a two-way coupled outdoor–indoor modeling framework within urbanMicroclimateFoam and compare it with loosely coupled approaches linking separate indoor and outdoor simulation tools.",
+         "Investigate the mutual influence of indoor and outdoor thermal environments, quantifying thermal comfort inside and outside buildings and the effects of building characteristics, urban morphology, ventilation and heat exchange across the building envelope. Consider different building and housing typologies and assess indoor overheating through indicators such as the frequency and duration of overheating hours.",
+         "Assess how outdoor adaptation measures influence indoor thermal comfort and cooling energy demand, including shading of buildings by trees and the cooling of outdoor air through evapotranspiration by trees. Investigate how trees influence natural ventilation by modifying wind patterns and potentially obstructing airflow around and into buildings. Quantify how these potentially competing effects influence the temperature of outdoor air supplied to buildings through natural and mechanical ventilation and air-conditioning systems.",
+         "Investigate the potential of passive cooling strategies, particularly night ventilation and natural ventilation, to reduce indoor overheating and mechanical cooling demand. Assess the role of balconies with greenery as intermediate thermal buffers, combining shading and evapo-transpirative cooling.",
+         "Quantify the impact of waste heat released by air-conditioning systems and heat pumps on the outdoor urban microclimate and pedestrian thermal comfort. Investigate the interactions between building cooling demand, heat rejection and outdoor temperatures, including potential feedback mechanisms that further intensify urban heat.",
+         "Evaluate synergies and trade-offs between outdoor heat mitigation, indoor thermal comfort and building cooling energy consumption during present-day and future extreme heat events. Identify effective combinations of building- and neighborhood-scale adaptation strategies.",
+         "Conduct indoor climate measurements in selected buildings and housing types, potentially through living labs, to characterize overheating, evaluate occupant thermal conditions and support the assessment of coupled indoor–outdoor modeling approaches."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be carried out within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT, in collaboration with Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment. The project will connect expertise in urban microclimate modeling with building physics, building energy performance and indoor thermal comfort."
+       },
+       {
+        "p": "Collaborations are envisaged with Professor Kristina Orehounig at TU Wien, whose research focuses on building and urban energy systems, and Professor Girma T. Bitsuamlak at Western University, London, Ontario, with expertise in wind engineering, climate-resilient buildings and neighborhoods, and natural ventilation."
+       },
+       {
+        "p": "The precise scope and organization of the collaboration will be discussed. Depending on the research activities and collaborative agreements between the participating institutions, the PhD/Postdoc may be based at Université de Sherbrooke or at a collaborating institution."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Mechanical, civil or architectural engineering.",
+         "Building physics, building energy performance or urban physics.",
+         "Applied physics, energy systems or environmental engineering.",
+         "Atmospheric sciences, urban climate or another closely related discipline with relevant computational and modeling experience."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience or strong interest in building energy modeling, urban microclimate modeling or computational fluid dynamics (CFD).",
+         "Knowledge of heat transfer, fluid mechanics, building physics and indoor thermal comfort.",
+         "Interest in coupled indoor–outdoor heat transfer processes and interactions between buildings and the urban environment.",
+         "Experience with numerical modeling and scientific programming, preferably Python and/or C++.",
+         "Knowledge of building energy simulation tools and/or urban climate modeling frameworks is an asset.",
+         "Interest in passive cooling, natural ventilation, urban greening and climate adaptation.",
+         "Strong analytical, communication and problem-solving skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UC5",
+    "theme": "UC",
+    "type": "PhD or Postdoc",
+    "title": "Urban Trees and Microclimate: Modeling Water Relations, Transpiration and Cooling under Climate Extremes",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Urban trees play a critical role in mitigating heat through shading and evapo-transpirative cooling. However, their cooling potential depends strongly on environmental conditions, tree characteristics and water availability. During prolonged heatwaves and droughts, soil water depletion and plant water stress can reduce transpiration and therefore limit the cooling provided by vegetation. At the same time, trees need sufficient water to sustain their physiological functions, growth and long-term survival. Understanding the interactions between soil, roots, stems, leaves and the atmosphere is therefore essential to quantify the cooling potential of urban trees and develop effective strategies for climate-resilient urban greening."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates the role of vegetation in urban heat mitigation. This project will develop a physically based Soil–Plant–Atmosphere model, describing water transport from soil through roots, stems and leaves to the atmosphere, coupled with stomatal regulation, transpiration and photosynthesis. Integrated into the urban microclimate modeling framework, the model will assess how tree species, water availability and environmental conditions influence tree growth, shading and evaporative cooling, particularly during droughts and extreme heat events."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Develop a physically-based Soil–Plant–Atmosphere Continuum (SPAC) model integrating water transport from soil through roots, stems and leaves, plant hydraulics, stomatal regulation, transpiration and photosynthesis. Quantify how environmental conditions and water stress influence CO₂ assimilation, water use and tree growth.",
+         "Develop a comprehensive water balance for urban trees, including rainfall interception, throughfall, stemflow, soil water storage, root water uptake and evapotranspiration. Assess the influence of soil properties, rooting depth, available soil volume, irrigation and wood-chip mulching on tree water availability.",
+         "Quantify how environmental conditions, tree characteristics and water stress influence urban cooling through shading and evapotranspiration. Investigate how drought and extreme heat affect transpiration, canopy cooling and the overall cooling potential of trees.",
+         "Characterize tree architecture, Leaf Area Density (LAD) and seasonal canopy development, and investigate how canopy structure and leaf characteristics influence radiation interception, shading, airflow and evapo-transpirative cooling. Compare tree species and functional types across different climates in terms of their hydraulic strategies, photosynthetic capacity and drought tolerance.",
+         "Couple the tree model with urban microclimate simulations to assess the cooling performance of street trees, tree rows and urban parks. Investigate how soil volume, water availability, tree growth and canopy development influence pedestrian thermal comfort.",
+         "Assess irrigation requirements and management strategies under present and future climate conditions, identifying approaches to sustain tree growth, water availability and cooling services during prolonged droughts and extreme heat events."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be carried out within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) in collaboration with Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment."
+       },
+       {
+        "p": "The project will involve collaboration with Professor Christian Messier at Université du Québec à Montréal (UQAM), whose research focuses on forest ecology, urban forestry, tree growth, biodiversity and the resilience of natural and urban forests to global change and with Dr. Lucie Merlier, Insa Lyon, whose research in the urban extreme heat includes a highly-resolved monitoring of urban trees,"
+       },
+       {
+        "p": "The precise scope and organization of the collaboration will be discussed. Depending on the research activities and collaborative agreements between the participating institutions, the PhD/Postdoc may be based at Université de Sherbrooke or at a collaborating institution."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Environmental, mechanical, civil or agricultural engineering.",
+         "Plant biology, plant physiology, forest sciences or ecology.",
+         "Hydrology, ecohydrology or environmental sciences.",
+         "Forestry, urban forestry or another closely related discipline with relevant modeling or experimental experience."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience or strong interest in plant physiology, tree hydraulics, soil–plant–atmosphere interactions or vegetation modeling.",
+         "Knowledge of water transport in plants, transpiration, stomatal regulation, photosynthesis and plant responses to environmental stress.",
+         "Interest in soil water balance, root systems, water availability and plant water stress.",
+         "Experience with numerical modeling, scientific programming and data analysis, preferably Python, C++ or similar languages.",
+         "Knowledge of urban microclimate modeling, vegetation models or computational fluid dynamics (CFD) is an asset.",
+         "Interest in urban forestry, climate-resilient tree species, nature-based solutions and urban heat mitigation.",
+         "Strong analytical, communication and problem-solving skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UC6",
+    "theme": "UC",
+    "type": "PhD or Postdoc",
+    "title": "Machine Learning for Urban Microclimate Prediction and Nowcasting",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Climate change is increasing the frequency and intensity of extreme heat events, creating an urgent need for high-resolution urban heat predictions. Timely and localized forecasts can warn citizens, help vulnerable populations adapt and enable municipalities to identify high-risk neighborhoods and implement targeted climate adaptation measures."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates innovative approaches to understanding and predicting urban microclimates for climate-resilient buildings and cities. This project develops machine learning models for neighborhood-scale urban microclimate nowcasting and short-term forecasting, integrating urban morphology, meteorological conditions, local measurements and high-resolution computational fluid dynamics (CFD) simulations into a dynamic urban microclimate digital platform. The objective is to provide localized climate predictions, assess outdoor thermal comfort and support targeted heat-risk management and urban adaptation strategies."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Develop machine learning models to predict key urban microclimate variables, including air temperature, relative humidity, wind speed and mean radiant temperature, using urban morphological parameters, meteorological conditions and local measurements to assess outdoor thermal comfort.",
+         "Combine historical measurements and high-resolution urban microclimate simulations, based on computational fluid dynamics (CFD), to train and evaluate models for nowcasting (the next few hours) and short-term forecasting (up to seven days), integrating real-time observations and weather forecasts.",
+         "Apply clustering and classification methods to identify distinct microclimatic zones within neighborhoods based on urban morphology, vegetation and surface characteristics, and develop simplified predictions of local environmental variables to identify heat hotspots and vulnerable areas.",
+         "Develop methods to combine physical knowledge, CFD-based urban microclimate modeling and machine learning, improving prediction accuracy, interpretability and transferability across different urban environments.",
+         "Integrate machine learning models, urban measurements and weather forecasts into a dynamic urban microclimate digital platform, providing localized predictions, outdoor thermal comfort assessments and heat-risk warnings for citizens and municipalities.",
+         "Apply and evaluate the developed approaches in different Canadian cities and Singapore, assessing their transferability across contrasting urban environments, morphologies and climates."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be carried out within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT), in collaboration with Professor Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment, Professor Yuan Chao at the National University of Singapore (NUS), whose expertise includes urban microclimate modeling and sensing, urban heat, urban greenery and climate-responsive design, and Professor Negin Nazarian at UNSW Sydney, whose research focuses on urban climate modeling, AI, urban heat and thermal comfort."
+       },
+       {
+        "p": "The project will combine expertise in urban climate modeling, computational fluid dynamics, machine learning and urban sensing, with contributions from other researchers and collaborators in CO-ACT and collaborating institutions."
+       },
+       {
+        "p": "The precise scope and organization of the collaboration will be discussed. Depending on the research activities and collaborative agreements between the participating institutions, the PhD/Postdoc, based at Université de Sherbrooke, may require scientific missions to collaborating institutions."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Computer science, artificial intelligence or data science.",
+         "Mechanical, civil or environmental engineering.",
+         "Atmospheric sciences, environmental sciences or urban climate.",
+         "Applied mathematics, applied physics or computational sciences.",
+         "Another closely related discipline with a strong background in machine learning, scientific computing or environmental modeling."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience or strong interest in machine learning, deep learning and data-driven prediction methods.",
+         "Good programming and scientific data-processing skills, particularly in Python and relevant machine learning libraries (e.g. PyTorch, TensorFlow or Scikit-learn).",
+         "Experience or knowledge of computational fluid dynamics (CFD), numerical modeling or urban microclimate simulations would be a strong asset.",
+         "Experience with time-series analysis, predictive modeling, data assimilation or spatiotemporal data analysis would be an asset.",
+         "Knowledge of urban climate, atmospheric processes, meteorology or environmental modeling would be an asset.",
+         "Interest in combining physical modeling and observational data with machine learning approaches.",
+         "Experience with large datasets, geospatial data, GIS or remote sensing would be an asset.",
+         "Interest in urban climate adaptation, outdoor thermal comfort and the application of digital technologies to urban planning.",
+         "Strong analytical, communication and problem-solving skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UC7",
+    "theme": "UC",
+    "type": "PhD or Postdoc",
+    "title": "Cascading Climate Solutions: Coupling Urban Climate, Building Physics and Building Energy",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Climate change is increasing the frequency and intensity of extreme heat events, while cold-climate regions such as Québec must also address substantial winter heating demands. Buildings and their surrounding urban environments are closely interconnected, yet they are still largely designed and managed separately. This often results in solutions that address one season (winter versus summer) at the expense of another, without adequately accounting for future climate conditions."
+       },
+       {
+        "p": "Addressing these challenges requires an integrated approach based on three complementary categories of solutions in a cascade: nature-based solutions, passive solutions and engineered systems. Nature-based solutions, such as urban vegetation, reduce outdoor and indoor thermal loads through shading and evapotranspirative cooling. Passive solutions, including building design, solar shading, thermal mass and natural ventilation, further reduce heating and cooling requirements. Finally, efficient engineered systems, including HVAC, heat pumps, seasonal thermal storage and intelligent control, meet the remaining demand while minimizing energy consumption and carbon emissions."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke brings together complementary expertise in urban climate, building physics and building energy systems to investigate how these solutions can be integrated across building and neighborhood scales."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Develop a coupled urban climate–building energy modeling framework, combining urbanMicroclimateFoam with building energy simulation tools, to capture interactions between outdoor microclimate, building performance and energy systems.",
+         "Quantify how nature-based and passive solutions influence indoor temperatures, overheating, thermal comfort, and heating and cooling demand across residential building types, Canadian climate zones and future climate scenarios.",
+         "Assess efficient HVAC systems, ground-source heat pumps and intelligent control strategies, with particular emphasis on seasonal thermal energy storage: summer heat rejection to the ground for winter heating and winter heat extraction to support summer cooling, improving heat-pump efficiency and balancing seasonal energy demand.",
+         "Investigate feedback between building energy systems and the urban microclimate, including waste heat rejection, heat recovery, peak electricity demand and energy flexibility.",
+         "Develop integrated modeling and optimization approaches to identify effective combinations of nature-based, passive and engineered solutions that reduce energy consumption, carbon emissions and peak demand while maintaining healthy indoor and outdoor environments.",
+         "Combine numerical modeling with measurements in selected residential buildings and instrumented living labs to investigate indoor–outdoor interactions and assess the performance of climate adaptation strategies, with particular attention to addressing both summer overheating and winter heating demand in cold-climate regions."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be carried out within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, bringing together three complementary areas of expertise. Professor Jan Carmeliet (CO-ACT) contributes expertise in urban climate and microclimate modeling; Professor Dominique Derome, Chair of Building and Urban Physics, contributes expertise in heat and moisture transfer in porous materials and multiscale physical processes in the built environment; and Professor José Candanedo at UdeS contributes expertise in building energy modeling, predictive control and building–grid interactions. The collaboration will also involve Professor Kristina Orehounig at TU Wien, whose research focuses on building physics, building performance simulation and integrated urban energy systems, and Dr. Yongling Zhao at ETH Zürich, whose research focuses on urban heat mitigation, particularly cascading approaches combining nature-based solutions and vegetation with passive and engineered cooling strategies."
+       },
+       {
+        "p": "The project will benefit from UdeS's research environment, including its building physics laboratories, instrumented campus and emerging Energy Park, providing opportunities for combined modeling and experimental investigations."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Mechanical, civil or architectural engineering.",
+         "Building physics, building energy performance or urban physics.",
+         "Energy systems, applied physics or environmental engineering.",
+         "Atmospheric sciences, urban climate or a closely related discipline with relevant computational experience."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience or strong interest in building energy modeling, urban microclimate modeling or computational fluid dynamics (CFD).",
+         "Knowledge of heat transfer, fluid mechanics, building physics and/or building energy systems.",
+         "Interest in interactions between buildings and their surrounding urban environment.",
+         "Experience with numerical modeling and scientific programming, preferably Python and/or C++.",
+         "Familiarity with building energy simulation tools, HVAC systems, heat pumps, thermal storage, energy management or urban climate modeling frameworks is an asset.",
+         "Interest in nature-based cooling, passive building design, natural ventilation and climate adaptation.",
+         "Strong analytical, communication and problem-solving skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UM",
+  "name": "Urban Materials",
+  "heading": "Porous Materials for Passive Cooling",
+  "intro": [
+   "This research theme develops porous and bio-based materials that cool buildings and cities passively, reducing the need for energy-intensive air conditioning. Combining atomistic modeling, lattice Boltzmann simulations, advanced imaging and laboratory experiments, the research links water sorption, evaporation, transpiration and radiative heat exchange at the pore scale to the cooling performance of materials and building components."
+  ],
+  "positions": [
+   {
+    "id": "UM1",
+    "theme": "UM",
+    "type": "PhD or Postdoc",
+    "title": "Atomistic Modeling of Thermosorption and Radiative Cooling in Cellulose-Based Materials",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Climate change is increasing the frequency and intensity of extreme heat events, creating a growing need for passive cooling solutions that reduce dependence on mechanical air conditioning. Bio-based and porous materials offer promising opportunities for developing sustainable cooling technologies by exploiting water adsorption, heat exchange and radiative heat transfer."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates innovative materials and technologies to improve the climate resilience of buildings and cities. This project investigates, at the molecular scale, how water adsorption and thermosorption (temperature-dependent water uptake and release accompanied by heat exchange) in cellulose-based, wood-derived and other porous materials can be exploited for passive cooling and potentially atmospheric water harvesting. Particular attention will be given to the coupling between moisture sorption, molecular structure and infrared radiative properties to explore new approaches combining adsorptive and radiative cooling."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Perform molecular dynamics simulations to investigate water adsorption, desorption and molecular rearrangement in cellulose-based and other porous materials, including their dependence on temperature and moisture content.",
+         "Investigate the molecular mechanisms of thermosorption, quantifying the heat released or absorbed during water uptake and release and determining their dependence on temperature, water loading and material structure.",
+         "Characterize infrared optical properties, particularly spectral emissivity and absorptivity, of dry and water-containing materials. Investigate how molecular water configurations and material structure influence radiative properties at wavelengths relevant to atmospheric transmission and radiative cooling.",
+         "Determine water sorption kinetics, molecular mobility and effective water diffusion coefficients, including their temperature dependence and behavior at elevated temperatures.",
+         "Investigate the coupling between thermosorption and radiative heat exchange to assess the potential of cellulose-based, wood-derived and other porous materials for combined adsorptive and radiative cooling, as well as atmospheric water harvesting.",
+         "Derive molecular-scale relationships and effective material properties that can be used in continuum-scale heat and moisture transport models and identify experimentally measurable properties and observables to support model validation.",
+         "Explore the influence of material composition, molecular structure, porosity and surface chemistry on cooling performance, identifying promising material configurations for passive cooling applications in buildings and urban environments."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be conducted within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT), in collaboration with Professor Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer in porous materials and multiscale physical processes in the built environment."
+       },
+       {
+        "p": "The project will also involve close collaboration with Professor Benoît Coasne, CNRS Research Director at the Laboratoire Interdisciplinaire de Physique (LIPhy), CNRS/Université Grenoble Alpes, and the Institut Laue-Langevin (ILL) in Grenoble, France. His expertise in molecular simulation, adsorption and transport phenomena in nanoporous materials will contribute to the investigation of water–material interactions and the molecular mechanisms governing thermosorption."
+       },
+       {
+        "p": "The precise scope and organization of the collaboration will be discussed. Depending on the research activities and collaborative agreements between the participating institutions, the PhD/Postdoc, based at Université de Sherbrooke, may require scientific missions to collaborating institutions."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Physics, applied physics or computational physics.",
+         "Chemical engineering, materials science or materials engineering.",
+         "Chemistry, physical chemistry or computational chemistry.",
+         "Mechanical or civil engineering or materials modeling.",
+         "Another closely related discipline with a strong background in molecular simulation or computational materials science."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Good knowledge of molecular-scale physical processes, particularly water–material interactions, adsorption and transport phenomena.",
+         "Experience with molecular dynamics simulations and atomistic modeling.",
+         "Familiarity with molecular simulation software and tools (e.g. LAMMPS, GROMACS or similar packages) would be an asset.",
+         "Knowledge of statistical mechanics, thermodynamics and intermolecular interactions.",
+         "Understanding of heat and mass transfer, moisture sorption and transport in porous materials would be an asset.",
+         "Experience with computational analysis of molecular trajectories, structural characterization and calculation of transport and thermodynamic properties.",
+         "Programming and scientific data analysis skills, particularly Python and/or C++.",
+         "Interest in multiscale modeling and connecting molecular-scale processes with macroscopic material properties.",
+         "Strong analytical, problem-solving and scientific writing skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UM2",
+    "theme": "UM",
+    "type": "PhD or Postdoc",
+    "title": "Salt-Enhanced Evaporative and Radiative Cooling in Porous Materials: Experimental Characterization supported by Atomistic Modeling",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Climate change is increasing the frequency and intensity of extreme heat events, creating a growing need for passive cooling solutions that reduce dependence on mechanical air conditioning. Hygroscopic materials offer promising opportunities for developing innovative cooling technologies by controlling water uptake and release and exploiting evaporative and radiative heat transfer."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates innovative materials and technologies to improve the climate resilience of buildings and cities. This project investigates the integration of hygroscopic salts into cellulose-based, wood-derived and other porous materials to enhance evaporative and radiative cooling. By combining material design, experimental characterization and atomistic modeling, the project aims to understand how salt–water–material interactions influence moisture sorption, evaporation, heat exchange and infrared radiative properties, and to develop optimized materials for combined evaporative and radiative cooling applications."
+       },
+       {
+        "p": "The experimental investigations will be complemented by atomistic modeling conducted within the UM1 project, providing molecular-level insights into the underlying physical mechanisms and supporting the interpretation of experimental results."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Design and develop porous materials incorporating hygroscopic salts, investigating the influence of salt concentration, material composition and pore structure on water uptake and cooling performance.",
+         "Develop experiments to quantify water absorption and release, evaporation rates, cooling performance and associated heat exchange under controlled temperature and relative humidity conditions.",
+         "Characterize radiative cooling properties, including infrared emissivity, and investigate the influence of salt integration, water content and material composition on radiative heat exchange.",
+         "Investigate coupled water transport, moisture sorption, evaporation and heat transfer, including the influence of temperature and environmental conditions on these processes.",
+         "Investigate coupled water transport, moisture sorption, evaporation and heat transfer, including the influence of temperature and environmental conditions on these processes, and identify the relevant material properties governing cooling performance.",
+         "Test the developed materials under realistic and variable environmental conditions, including variations in temperature, relative humidity and solar radiation, to assess their cooling performance, response to changing weather conditions, durability and stability, and potential for practical applications.",
+         "Collaborate with the UM1 project on atomistic modeling of water–salt–material interactions and thermosorption. Use the resulting molecular-level insights to support the interpretation of experimental observations and establish links between molecular mechanisms and macroscopic material properties.",
+         "Combine experimental measurements and atomistic modeling to understand the underlying physical mechanisms, derive relevant material properties and identify promising material compositions for combined evaporative and radiative cooling."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be conducted within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) in collaboration with Professor Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer in porous materials and multiscale physical processes in the built environment."
+       },
+       {
+        "p": "The project will also involve collaboration with Professors Noushine Shahidzadeh and Daniel Bonn at the Institute of Physics, University of Amsterdam, whose research expertise includes hygroscopic materials, salt crystallization, water transport and evaporation phenomena."
+       },
+       {
+        "p": "A further collaboration with Professor Benoît Coasne, CNRS Research Director at the Laboratoire Interdisciplinaire de Physique (LIPhy), CNRS/Université Grenoble Alpes, and the Institut Laue-Langevin (ILL) in Grenoble, France, will bring expertise in molecular simulation, adsorption and transport phenomena in nanoporous materials."
+       },
+       {
+        "p": "The precise scope and organization of the collaborations will be discussed. Depending on the research activities and collaborative agreements between the participating institutions, the PhD/Postdoc based at Université de Sherbrooke, may require scientific missions to collaborating institutions."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Chemical, mechanical, or civil engineering.",
+         "Materials science or materials engineering.",
+         "Chemistry, physical chemistry or computational chemistry.",
+         "Physics, applied physics or computational physics.",
+         "Another closely related discipline with a strong background in heat and mass transfer or experimental materials research."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Good knowledge of heat and mass transfer, moisture sorption, evaporation or transport phenomena in porous materials.",
+         "Experience with experimental characterization of materials, particularly moisture sorption, thermal measurements, evaporation or controlled-environment testing.",
+         "Knowledge of hygroscopic materials, salt–water interactions, salt crystallization or moisture-storage mechanisms would be an asset.",
+         "Experience with infrared spectroscopy, emissivity measurements or radiative heat transfer would be an asset.",
+         "Programming and scientific data analysis skills (e.g. Python, MATLAB or C++).",
+         "Experience with molecular dynamics simulations or atomistic modeling would be an asset.",
+         "Understanding of thermodynamics, phase transitions and coupled heat and moisture transport.",
+         "Interest in combining experimental research and computational modeling to investigate physical processes in porous materials.",
+         "Strong analytical, problem-solving and scientific writing skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UM3",
+    "theme": "UM",
+    "type": "PhD or Postdoc",
+    "title": "Physics-Informed Design of Functionally Graded Porous Materials for Efficient Transpiration Cooling Using Lattice Boltzmann Modeling",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Climate change is increasing the frequency and intensity of extreme heat events, creating a growing need for passive cooling solutions that reduce dependence on mechanical air conditioning."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates innovative materials and technologies to improve the climate resilience of buildings and cities. Inspired by water transport and evaporative cooling in leaves, this project investigates transpiration cooling using functionally graded porous materials that exploit capillary pumping to supply water to an evaporating surface. The objective is to understand and optimize the coupled processes of multiphase flow, capillary water transport, evaporation and heat transfer through pore-scale modeling, enabling the design of porous architectures that maximize cooling performance while minimizing water consumption."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Develop a three-dimensional, GPU-based hybrid Lattice Boltzmann Method (LBM) for multicomponent and multiphase flow and heat transfer involving water and air, including liquid–vapor phase transitions and evaporation.",
+         "Implement the model to investigate capillary water transport, liquid–vapor interface dynamics and evaporative cooling in functionally graded porous structures with controlled pore sizes, porosity and pore-size distributions.",
+         "Generate a comprehensive pore-scale simulation database covering different porous architectures, material properties and operating conditions. Use physics-informed machine learning and surrogate models to explore the design space and identify architectures that maximize cooling while minimizing water consumption.",
+         "Investigate the influence of pore structure, wettability and material properties on capillary pumping, water supply to the evaporating surface and overall cooling performance.",
+         "Validate the numerical models against experimental results from the UM4 project, comparing water transport, evaporation and thermal response under different operating conditions.",
+         "Derive effective heat and moisture transport properties and upscaling relationships to support the implementation of transpiration-cooled materials in larger-scale building and urban microclimate simulations."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be conducted within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) in collaboration with Professor Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose expertise includes building physics, heat and moisture transfer in porous materials and experimental characterization."
+       },
+       {
+        "p": "The numerical modeling will benefit from close collaboration with Professor Linlin Fei (School of Energy and Power Engineering, Xi'an Jiaotong University, China) and Professor Jianlin Zhao (College of Petroleum Engineering, China University of Petroleum-Beijing, China). Both are internationally recognized experts in Lattice Boltzmann modeling and multiphase flow in porous media and have previously collaborated with Professor Carmeliet at ETH Zurich."
+       },
+       {
+        "p": "The project will also involve close collaboration with the CO-ACT experimental research team, which investigates water transport and evaporative cooling in 3D-printed functionally graded porous materials using micro-CT imaging and thermal measurements. This will establish a direct link between pore-scale simulations, experimental observations and the development of effective material properties."
+       },
+       {
+        "p": "The precise scope and organization of the collaboration will be discussed. Depending on the research activities and collaborative agreements between the participating institutions, the PhD/Postdoc, based at Université de Sherbrooke, may require scientific missions to collaborating institutions."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Mechanical, chemical, civil or computational engineering.",
+         "Physics, applied physics or computational physics.",
+         "Computational science, applied mathematics or computer science.",
+         "Materials science or another closely related field with a strong background in numerical modeling."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Strong knowledge of heat and mass transfer, fluid mechanics or transport processes in porous materials.",
+         "Experience in multiphase flow modeling, computational fluid dynamics or heat-transfer simulations.",
+         "Strong programming skills in C++ and Python.",
+         "Experience with GPU programming (CUDA or similar) and high-performance computing (HPC) would be highly desirable.",
+         "Knowledge of the Lattice Boltzmann Method (LBM), phase-change modeling, porous-media transport or capillary phenomena would be a strong asset.",
+         "Experience with machine learning, scientific data analysis and surrogate modeling, preferably applied to physical systems.",
+         "Ability to develop, implement and optimize numerical models and analyze large simulation datasets.",
+         "Interest in connecting pore-scale numerical simulations with experimental observations and multiscale modeling.",
+         "Strong analytical, problem-solving and scientific writing skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UM4",
+    "theme": "UM",
+    "type": "PhD or Postdoc",
+    "title": "Experimental Characterization and Multiscale Modeling of Functionally Graded Porous Materials for Transpiration Cooling",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Climate change is increasing the frequency and intensity of extreme heat events, creating a growing need for passive cooling solutions that reduce dependence on mechanical air conditioning."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates innovative materials and technologies to improve the climate resilience of buildings and cities. Inspired by water transport and evaporative cooling in leaves, this project explores transpiration cooling using functionally graded porous materials that exploit capillary pumping to supply water to an evaporating surface. The objective is to understand how porous-material architecture, water transport and evaporation interact to determine cooling performance and water consumption, and to translate this understanding into effective cooling solutions for buildings and urban environments."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Design and fabricate (3D-printed) functionally graded porous structures with controlled porosity, pore sizes and pore-size gradients.",
+         "Perform micro-CT experiments at (sub)micron scale to visualize and quantify water uptake and its spatial and temporal evolution within porous structures, complemented by temperature measurements to characterize their thermal response during evaporation and cooling.",
+         "Develop image-processing and analysis workflows for micro-CT data, including image reconstruction, filtering, segmentation and quantitative characterization of pore structures, liquid–solid–air distributions and evolving liquid–vapor interfaces.",
+         "Investigate capillary water transport, liquid–vapor interface dynamics, evaporation and heat transfer. Use experimental results to validate pore-scale Lattice Boltzmann simulations and physics-informed machine-learning models, supporting the optimization of porous architectures for maximum cooling and minimum water consumption.",
+         "Develop and test outdoor prototype panels to assess transpiration cooling under real environmental conditions, investigating cooling performance, capillary water supply and the spatial uniformity of surface cooling under varying weather conditions.",
+         "Derive effective heat and moisture transport properties. Contribute to implementing the validated models in uMFoam (urbanMicroclimateFoam), in collaboration with the urban microclimate modeling team, to assess the cooling potential of transpiration-cooled materials under different climatic conditions and urban morphologies."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be conducted within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) in collaboration with Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer in porous materials and multiscale physical processes in the built environment. The project will also involve close collaboration with the UM3 researcher developing pore-scale Lattice Boltzmann (LBM) simulations."
+       },
+       {
+        "p": "The experimental research will benefit from collaboration with Professor Peter Moonen (Université de Pau et des Pays de l'Adour, France), Director of the DMEX Centre for X-ray Imaging, and Professor Hannelore Derluyn (CNRS Research Scientist, Université de Pau et des Pays de l'Adour, France). Both collaborated with Prof. Carmeliet at ETH Zurich and bring expertise in X-ray microtomography, image analysis and multiphase transport in porous materials."
+       },
+       {
+        "p": "The precise scope and organization of the collaboration will be discussed. Depending on the research activities and collaborative agreements between the participating institutions, the PhD/Postdoc, based at Université de Sherbrooke, may require scientific missions at collaborating institutions."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Mechanical, civil or chemical engineering.",
+         "Materials science or materials engineering.",
+         "Physics, applied physics or computational physics.",
+         "Another closely related field with a strong background in heat and mass transfer."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Good knowledge of heat and mass transfer in porous materials.",
+         "Experience with experimental techniques, preferably micro-CT, microfluidics or thermal measurements.",
+         "Experience in image processing and quantitative image analysis, particularly image segmentation, 3D reconstruction and morphological characterization of porous structures, is highly desirable.",
+         "Familiarity with image-analysis software and tools (e.g. Avizo, Dragonfly, ImageJ/Fiji or Python-based image-processing libraries) would be an asset.",
+         "Programming and scientific data analysis skills (e.g. Python, MATLAB or C++).",
+         "Experience with 3D printing, experimental instrumentation or numerical modeling would be an asset.",
+         "Strong analytical, problem-solving and scientific writing skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UR",
+  "name": "Urban Resilience",
+  "heading": "Urban Climate Storylines, Social Resilience and Participatory Adaptation",
+  "intro": [
+   "This research theme aims to translate scientific insights into practical, socially accepted urban climate adaptation strategies addressing the combined challenges of extreme heat, urban flooding and social vulnerability. Expected outcomes include stakeholder-informed climate storylines, adaptation pathways, planning recommendations and practical guidelines to support equitable and resilient urban climate adaptation."
+  ],
+  "positions": [
+   {
+    "id": "UR1",
+    "theme": "UR",
+    "type": "PhD or Postdoc",
+    "title": "Social Resilience to Urban Heat and Flooding",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Heat and flooding are major climate hazards that affect individual well-being, behavior, social interactions and community resilience. Understanding climate risks therefore requires not only high-resolution physical modeling of exposure, but also an understanding of how different population groups experience, perceive and respond to these hazards."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates how physical climate risks can be translated into actionable and context-specific adaptation strategies. This project connects high-resolution modeling of heat and flooding with social vulnerability, behavioral responses and the acceptance of adaptation measures. By combining physical climate modeling with social science approaches, it aims to develop a more comprehensive understanding of urban climate risks and support the design of targeted adaptation strategies."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Combine high-resolution physical exposure modeling results with surveys and socio-economic and socio-demographic data to investigate how heat and flooding affect different population groups and identify communities with high vulnerability or low social resilience.",
+         "Investigate how exposure, vulnerability, housing and living arrangements influence coping and adaptation behavior, and identify social archetypes with different levels of risk tolerance, values, adaptive capacities and resilience.",
+         "Use surveys, choice experiments and willingness-to-pay approaches to assess preferences for heat and flood adaptation measures, including how acceptance changes when heat and flooding risks occur individually or in combination.",
+         "Link physical exposure, social vulnerability and acceptance of interventions to identify context-specific adaptation strategies and assess their potential to strengthen social resilience and long-term well-being.",
+         "Develop comparative Living Lab case studies in Canadian cities, complemented by insights from ongoing research in Singapore, to provide an international perspective on social resilience to urban heat and flooding under contrasting climatic, urban and socio-economic conditions, to catalyze creative solutions. The Living Labs will engage local communities and stakeholders in understanding climate risk perceptions, evaluating adaptation preferences and behavioral responses, and co-developing context-specific solutions."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be carried out within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) ,in collaboration with Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment."
+       },
+       {
+        "p": "It will be conducted in collaboration with Professor Renate Schubert, Professor Emerita of Economics at ETH Zürich, whose research focuses on behavioral economics, environmental and energy economics, decision-making under risk and uncertainty, and social resilience. The international collaboration also includes Professor Yuan Chao at the National University of Singapore (NUS), whose expertise lies in urban microclimate modeling and sensing, urban heat, urban greenery and climate-responsive design. Further collaborators in urban climate, social sciences and behavioral research may be involved."
+       },
+       {
+        "p": "The project will be closely connected to the Chair's other research activities on Urban Climate Storylines and Participatory Implementation, particularly the development of Living Labs and the co-creation of adaptation strategies. It will also benefit from collaboration with the UR3 position on urban microclimate modeling, providing high-resolution physical exposure data for investigating social vulnerability and adaptation preferences."
+       },
+       {
+        "p": "The precise scope and organization of the collaboration will be discussed. Depending on the research activities and collaborative agreements between the participating institutions, the PhD/Postdoc, based at Université de Sherbrooke, may require scientific missions at collaborating institutions."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Economics, behavioral economics or environmental economics.",
+         "Social sciences, sociology or human geography.",
+         "Environmental studies, sustainability or climate adaptation.",
+         "Public policy, urban planning or a related discipline."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience or strong interest in survey design, behavioral research and quantitative or qualitative social science methods.",
+         "Knowledge of socio-economic analysis, statistical methods and data analysis.",
+         "Interest in climate risks, social vulnerability, resilience and adaptation.",
+         "Experience with choice experiments, willingness-to-pay methods or behavioral economics would be an asset.",
+         "Interest in interdisciplinary research combining physical climate modeling and social sciences.",
+         "Strong analytical, communication and writing skills.",
+         "Ability to work independently and collaboratively in an international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UR2",
+    "theme": "UR",
+    "type": "PhD or Postdoc",
+    "title": "Urban Climate Storylines, Living Labs and Participatory Climate Adaptation",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Climate adaptation requires more than understanding future climate risks. It also requires translating scientific knowledge into locally relevant strategies that reflect community needs, social priorities and the practical possibilities for implementation. Urban Climate Storylines provide a framework for connecting future climate conditions, urban development, societal vulnerability and possible adaptation pathways."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, aims to connect urban climate research with societal needs and practical climate adaptation. This project focuses on developing Urban Climate Storylines and establishing Living Labs in which researchers, municipalities and communities jointly explore future climate challenges and co-develop adaptation strategies. It investigates the institutional, governance, legal, financial and societal barriers that prevent municipalities from translating climate knowledge and adaptation plans into concrete action, and explores how participatory approaches can help overcome these barriers."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Develop Urban Climate Storylines integrating future climate conditions, urban development, socio-economic conditions and potential adaptation pathways.",
+         "Establish and facilitate Living Labs with municipalities, communities and other stakeholders in Canada and internationally.",
+         "Design and conduct participatory workshops and co-creation processes to identify local climate challenges, adaptation needs and priorities.",
+         "Integrate findings from social resilience research, including community surveys, behavioral responses and adaptation preferences.",
+         "Co-develop and evaluate adaptation strategies, including urban greening, shading, ventilation and other heat and flood mitigation measures.",
+         "Investigate the social acceptance, equity, feasibility and potential impacts of different adaptation pathways.",
+         "Develop approaches for translating scientific knowledge and community perspectives into municipal planning and decision-making.",
+         "Investigate institutional, governance, legal, regulatory and financial barriers to urban heat and flood adaptation, including fragmented responsibilities, limited resources, funding mechanisms and competing planning priorities.",
+         "Explore how Urban Climate Storylines and participatory Living Labs can overcome these barriers, strengthen collaboration and governance, and accelerate the implementation of locally relevant adaptation strategies"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be carried out within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) in collaboration with Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment."
+       },
+       {
+        "p": "It will be conducted in collaboration with Professor Catherine Choquette at the Research Center on Environmental Law and Governance (CRRDG), Faculty of Law, Université de Sherbrooke whose expertise focuses on environmental law, climate governance, environmental policy and the legal and institutional dimensions of sustainable development and climate adaptation. The candidate will work closely with researchers in urban climate modeling, social sciences and behavioral research, including the researchers involved in the Chair's project on Social Resilience to Urban Heat and Flooding."
+       },
+       {
+        "p": "Close collaboration with municipalities as City of Montreal, Longueuil or Sherbrooke, public-health agencies, community organizations and urban planning stakeholders will be essential. The position will also contribute to the development of comparative Living Labs in Canada and Singapore."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Urban planning, geography or environmental studies.",
+         "Social sciences, sociology or human geography.",
+         "Sustainability, climate adaptation or environmental governance.",
+         "Public policy, public administration, environmental law or related disciplines.",
+         "Other closely related disciplines with a background in urban development, climate policy or societal aspects of climate adaptation."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience or strong interest in participatory research, stakeholder engagement and qualitative methods.",
+         "Knowledge of climate adaptation, urban planning or environmental governance.",
+         "Interest in investigating institutional, governance, legal, regulatory and financial barriers to implementing urban climate adaptation.",
+         "Experience in organizing workshops, surveys or community-based research.",
+         "Understanding of municipal decision-making, public policy, planning processes or climate adaptation financing would be an asset.",
+         "Strong communication, facilitation and coordination skills.",
+         "Interest in interdisciplinary research connecting climate science and social sciences.",
+         "Ability to work independently and collaboratively in an international research team.",
+         "Fluency in written and spoken French and English, essential for engaging with Québec municipalities and international research partners."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UR3",
+    "theme": "UR",
+    "type": "PhD or Postdoc",
+    "title": "Urban Microclimate Modeling, Climate Storylines and Adaptation Pathways",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Understanding future urban heat risks requires connecting high-resolution urban microclimate simulations with urban development, socio-economic conditions and human vulnerability. Translating these results into meaningful adaptation pathways also requires collaboration between engineers, climate scientists, social scientists, planners and local stakeholders."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, combines advanced urban microclimate modeling, environmental measurements and interdisciplinary research to support climate-resilient cities. This project aims to connect physical urban climate simulations with Urban Climate Storylines and participatory adaptation planning, providing the scientific basis for assessing future climate risks and evaluating adaptation strategies."
+       }
+      ]
+     },
+     {
+      "h": "Research program",
+      "blocks": [
+       {
+        "ul": [
+         "Conduct high-resolution urban microclimate simulations to assess present and future heat conditions and the effects of urban form, vegetation and climate adaptation measures.",
+         "Translate simulation results into spatially explicit heat-exposure and thermal comfort indicators relevant to urban planning.",
+         "Develop Urban Climate Storylines combining microclimate simulations, climate projections, urban development and socio-economic scenarios.",
+         "Integrate social vulnerability, behavioral responses and community adaptation preferences obtained through collaboration with the Social Resilience to Urban Heat and Flooding project.",
+         "Provide climate simulations, visualizations and scenario assessments to support Living Labs, participatory workshops and co-creation activities.",
+         "Evaluate adaptation pathways, including greening, shading and ventilation, under different climatic and urban development scenarios.",
+         "Contribute to translating simulation results into accessible information and decision-support tools for municipalities and planning stakeholders."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The project will be carried out within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) in collaboration with Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment, and with researchers involved in social resilience and participatory climate adaptation."
+       },
+       {
+        "p": "The project will also involve collaboration with Professor Catherine Choquette at the Research Center on Environmental Law and Governance (CRRDG), Faculty of Law, Université de Sherbrooke and with municipalities, planners and community stakeholders. The candidate will contribute directly to the scientific activities of the Living Labs by providing physical climate assessments and evaluating the potential impacts of adaptation strategies."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in one of the following disciplines:"
+       },
+       {
+        "ul": [
+         "Mechanical, civil, environmental or urban engineering.",
+         "Building physics, environmental physics or atmospheric sciences.",
+         "Urban planning, geography or environmental studies, with a strong background in computational modeling.",
+         "Another closely related discipline with relevant modeling experience."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience or strong interest in urban microclimate modeling, CFD or environmental simulations.",
+         "Programming and scientific data-processing skills, preferably Python.",
+         "Knowledge of heat transfer, urban climate or environmental fluid mechanics.",
+         "Interest in climate adaptation, urban planning and the socio-economic dimensions of climate risks.",
+         "Motivation to work across engineering, physical sciences and social sciences.",
+         "Strong analytical, communication and problem-solving skills.",
+         "Ability to work independently and collaboratively in an interdisciplinary international research team.",
+         "Fluency in written and spoken English; knowledge of French is an asset"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UT",
+  "name": "Urban Technologies",
+  "heading": "Advanced Climate Measurement, Monitoring and Digital Technologies",
+  "intro": [
+   "This research support area focuses on developing, integrating and operating advanced measurement, imaging and digital technologies that strengthen the scientific capabilities and operational activities of the Eddie Goldenberg Research Chair of Canada on Urban Climate. It provides the technological infrastructure, data-management capacity and digital tools needed to support research activities across the Chair's different themes. The emphasis is on technology development and integration, experimental and data infrastructure, and the translation of scientific knowledge into accessible information, digital tools and decision-support solutions for municipalities, planners and communities."
+  ],
+  "positions": [
+   {
+    "id": "UT1",
+    "theme": "UT",
+    "type": "Research Engineer",
+    "title": "Advanced Urban Climate Measurement, Monitoring and Real-Time Data Integration",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Climate change is increasing the frequency and intensity of extreme heat events, particularly in urban areas. Understanding urban climate requires advanced measurement technologies and integrated monitoring systems capable of capturing atmospheric conditions and microclimate variability."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, develops advanced approaches to measuring, modeling and mitigating urban climate risks. This position will contribute to developing and operating an integrated urban climate observation infrastructure, combining advanced instruments, distributed sensor networks and real-time data systems."
+       }
+      ]
+     },
+     {
+      "h": "Main responsibilities",
+      "blocks": [
+       {
+        "ul": [
+         "Deploy and operate advanced measurement systems, including Doppler LiDARs, sonic anemometers, and other turbulence sensors.",
+         "Perform urban mapping using terrestrial laser scanning and UAV-based LiDAR and thermal imaging to characterize urban geometry, vegetation and surface temperatures.",
+         "Develop and maintain distributed IoT-based urban microclimate monitoring networks.",
+         "Integrate heterogeneous sensor systems into a centralized real-time data infrastructure.",
+         "Develop data acquisition, processing, quality-control and visualization pipelines.",
+         "Connect measurement systems with CFD simulations to support near-real-time data assimilation and the generation of urban climate indicators.",
+         "Ensure instrument calibration, maintenance and technical documentation."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The engineer (recognized as Research Professionals within the UdeS staff category) will work within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) in collaboration with Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment, other engineers, technicians, researchers and students, as well as external partners, on the development and operation of technologies for urban climate monitoring, modeling and climate adaptation."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in:"
+       },
+       {
+        "ul": [
+         "Electrical, mechanical, computer or environmental engineering.",
+         "Mechatronics, instrumentation or atmospheric sciences.",
+         "Another closely related field."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience with environmental instrumentation, sensors and data acquisition.",
+         "Knowledge of LiDAR, turbulence measurements, thermal imaging or IoT networks.",
+         "Programming skills (Python, C++ or MATLAB).",
+         "Experience with data processing, communication systems and sensor integration.",
+         "Practical skills in calibration, maintenance and troubleshooting.",
+         "Ability to work independently and in an interdisciplinary team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UT2",
+    "theme": "UT",
+    "type": "Research Engineer",
+    "title": "Advanced Imaging and Experimental Characterization of Porous Materials",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Understanding heat and mass transfer in complex materials requires advanced experimental techniques capable of visualizing and quantifying physical processes across scales. The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, led by Professor Jan Carmeliet, investigates transport processes in porous materials and innovative technologies for climate-resilient buildings and cities."
+       },
+       {
+        "p": "This position focuses on developing, operating and maintaining advanced imaging and experimental systems, particularly for characterizing material structures and investigating fluid transport, heat and moisture transfer."
+       }
+      ]
+     },
+     {
+      "h": "Main responsibilities",
+      "blocks": [
+       {
+        "ul": [
+         "Develop and operate advanced imaging systems, particularly X-ray micro-computed tomography (micro-CT).",
+         "Design and implement experimental setups combining imaging, fluid transport and thermal measurements, including sensor integration, data acquisition and automation.",
+         "Support the design and fabrication of experimental samples and testing systems.",
+         "Plan and conduct experiments, including data acquisition, post-processing and analysis of experimental results.",
+         "Develop image-processing methods for image reconstruction, segmentation and quantitative analysis.",
+         "Ensure equipment calibration, maintenance and technical documentation."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The engineer (recognized as Research Professionals within the UdeS staff category) will work within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, in collaboration Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment, and engineers and technicians from the Institut interdisciplinaire d’innovation technologique (3IT), particularly its Matériaux shared platform. The position will also involve collaboration with national and international partners specializing in imaging, material characterization and heat and mass transfer."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in:"
+       },
+       {
+        "ul": [
+         "Mechanical, materials, chemical or civil engineering.",
+         "Experimental or applied physics.",
+         "Materials science or imaging sciences.",
+         "Another closely related field."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Experience with experimental design and laboratory instrumentation.",
+         "Knowledge of imaging techniques, preferably X-ray micro-CT.",
+         "Programming and image-analysis skills (Python, MATLAB or ImageJ).",
+         "Experience with data acquisition and experimental measurements.",
+         "Knowledge of heat and mass transfer or material characterization.",
+         "Ability to work independently and in an interdisciplinary team.",
+         "Fluency in written and spoken English; knowledge of French is an asset."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "UT3",
+    "theme": "UT",
+    "type": "Research Engineer",
+    "title": "Digital Microclimate Platform for Climate-Informed Planning",
+    "sections": [
+     {
+      "h": null,
+      "blocks": [
+       {
+        "p": "Urban heat exposure varies significantly across neighborhoods and population groups. Translating climate simulations and measurements into accessible information and practical decision-support tools is essential for climate-informed urban planning."
+       },
+       {
+        "p": "The Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-Act) at Université de Sherbrooke, led by Professor Jan Carmeliet, develops advanced approaches to urban climate assessment by combining microclimate simulations, environmental measurements, artificial intelligence and digital technologies."
+       },
+       {
+        "p": "The objective of this position is to develop an advanced Digital Microclimate Platform for Canadian cities, building on previous implementations in Singapore and Zurich. The platform will integrate climate simulations, real-time measurements, AI-based prediction tools and socio-economic information into an accessible decision-support environment, enabling municipalities and urban planners to assess heat risks and evaluate the effectiveness of climate adaptation and mitigation strategies."
+       }
+      ]
+     },
+     {
+      "h": "Main responsibilities",
+      "blocks": [
+       {
+        "ul": [
+         "Develop and maintain the software architecture and technical infrastructure of the Digital Microclimate Platform.",
+         "Integrate climate simulations, real-time sensor measurements, meteorological data and socio-economic datasets provided by other team members.",
+         "Integrate AI-based surrogate models and machine-learning tools developed by the research team for rapid microclimate prediction. Incorporate short-term urban climate nowcasting and heat-risk assessment tools developed by other team members.",
+         "Develop interactive maps, dashboards and visualization tools to explore and communicate urban microclimate conditions.",
+         "Develop interactive scenario-analysis tools to assess adaptation measures such as greening, shading and ventilation, and support the development of climate storylines and co-creation activities in urban Living Labs.",
+         "Ensure software testing, documentation, maintenance and continuous improvement of the platform."
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Research environment and collaboration",
+      "blocks": [
+       {
+        "p": "The engineer (recognized as Research Professionals within the UdeS staff category) will work within the Eddie Goldenberg Research Chair of Canada on Urban Climate (CO-ACT) at Université de Sherbrooke, in close collaboration with Dominique Derome, Chair of Building and Urban Physics at Université de Sherbrooke, whose research focuses on heat and moisture transfer and multiscale physical processes in the built environment. The candidate will play an essential role in developing and implementing the Digital Microclimate Platform, working closely with researchers, engineers and students within the Chair's team, as well as municipalities and urban planning stakeholders."
+       }
+      ]
+     },
+     {
+      "h": "Candidate profile and qualifications",
+      "blocks": [
+       {
+        "p": "The candidate should hold a Master's degree or PhD in:"
+       },
+       {
+        "ul": [
+         "Computer science, software or computer engineering.",
+         "Data science or artificial intelligence.",
+         "Geomatics or geographic information systems.",
+         "Another closely related field."
+        ]
+       },
+       {
+        "p": "The ideal candidate should demonstrate:"
+       },
+       {
+        "ul": [
+         "Strong programming skills (Python, JavaScript or similar).",
+         "Experience with software development, databases and data integration.",
+         "Knowledge of machine learning and AI-based prediction methods.",
+         "Experience with GIS, geospatial data and interactive visualization.",
+         "Experience with web applications, dashboards or cloud computing.",
+         "Ability to work independently and in an interdisciplinary team.",
+         "Fluency in written and spoken English, knowledge of French is an asset"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
