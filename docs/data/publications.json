@@ -2761,16 +2761,6 @@
  },
  {
   "category": "articles",
-  "year": 2016,
-  "title": "X-ray microtomography of wall prothesis, a new way to look at interaction of human tissues and prosthesis",
-  "authors": "Voisard Gabrielle, Hartmann Stefan, Carl Stefan, Alessandra Patera, Kaufmann Rolf, Dominique Derome and Gaétan Brochu",
-  "info": "<em>Frontiers in Bioengineering and Biotechnology</em>, vol. 4, Frontiers Media, 2016.",
-  "doi": "10.3389/conf.fbioe.2016.01.02628",
-  "link": null,
-  "abstract": "Introduction: Interactions of prostheses, used to strengthen abdominal weaknesses, with human tissues have yet to be fully understood. Different microscopy approaches necessitate intrusive treatments of samples [1]. This project applies X-ray micro-tomography in order to acquire volumetric datasets of explanted synthetic abdominal prostheses and obtain qualitative and quantitative tri-dimensional (3D) information of the mesh and the integration of human tissue without disrupting its architecture after explantation comparing to virgin prosthesis. This imaging concept has yet to be applied for abdominal prostheses. Materials and Methods: We imaged 5 virgin prostheses in air (Allomax, Bard mesh, Composix L/P mesh, Parietex, Surgimesh) and one in water (Bard mesh), one human flesh sample and 3 explanted prostheses samples for a total of 10 datasets. Samples were cut out of the larger sources to be approx. 5 x 5 x 5 mm3 and fitted in 5 mm diameter kapton tube, as shown in Figure 1. Data acquisition was performed at the Center for X-ray Analytics at Empa, in Duebendorf, Switzerland. Each sample was imaged in a 360˚ manner. Source-detector distance was 1017 mm, as shown in Fig. 1. The detector was an amorphous-Silicon flat panel detector with 2048 x 2048 pixels panel. The total acquisition time varied from 30 to 60 minutes, the number of projections from 721 to 1441, the voltage from 50 to 80 kV, the current from 100 to 200 μA and the voxel size from 2.8 to 3.7 μm, providing a final resolution better than 10 μm. Data sets were reconstructed using the software Octopus and isolation using segmentation. 3D visualisation of the protheses were obtained using the software Avizo. Results and Discussion: Imaging of the different prostheses in air resulted in clear 3D reconstructions, except for allomax, the human dermis sample. The bard mesh in water showed less clear borders due to similar densities thus low contrast between the prosthesis and water. The three explanted prostheses showed very good 3D reconstructions, probably due to the fibrosis around the fibres of the mesh. Segmentation, virtual removal of the flesh to display the mesh by itself, was successful, although challenging when the prosthesis was in contact with lipid tissues. Surfaces of the isolated prostheses lack sharpness, due to similar densities of flesh and polymer. The overall geometry of these prostheses are remarkably conserved, as shown in Fig. 2.3. Qualitative comparison of two explanted polypropylene monofilament meshes (Bard) vs. virgin indicated a directional stretching of similar magnitude in both cases. Cause of deformation could be tissue ingrowth, mechanical shearing, tensile strain at fixing. Deformation will be investigated quantitatively using image registration. Conclusion: X-ray microtomography captures the configuration of protheses embedded in human tissues with a resolution of a few micrometer. Proper segmentation of the mesh from the tissues is achieved. This advance opens the door for full understanding of the deformation of explanted meshes."
- },
- {
-  "category": "articles",
   "year": 2015,
   "title": "A 3D contour based geometrical model generator for complex-shaped horticultural products",
   "authors": "Seppe Rogge, Thijs Defraeye, Els Herremans, Pieter Verboven and Bart M. Nicolai",
@@ -4213,7 +4203,7 @@
   "category": "articles",
   "year": 2011,
   "title": "Intercomparison of wind-driven rain deposition models based on two case studies with full-scale measurements",
-  "authors": "Bert J. E. Blocken, Masaru Abuku, Kristine Nore, PM Petra Briggen, H.L. Schellen, Jan Vincent Thue, Staf Roels and Jan Carmeliet",
+  "authors": "Bert J. E. Blocken, Masaru Abuku, Kristine Nore, PM Petra Briggen, HL Henk Schellen, Jan Vincent Thue, Staf Roels and Jan Carmeliet",
   "info": "<em>Journal of Wind Engineering and Industrial Aerodynamics</em>, vol. 99, pp. 448-459, Elsevier BV, 2011.",
   "doi": "10.1016/j.jweia.2010.11.004",
   "link": null,
@@ -5154,7 +5144,7 @@
   "year": 2003,
   "title": "Quantitative characterization of fracture apertures using microfocus computed tomography",
   "authors": "K. Vandersteen, Bert Busselen, Koen Van Den Abeele and Jan Carmeliet",
-  "info": "<em>Geological Society London Special Publications</em>, vol. 215, pp. 61-68, Geological Society of London, 2003.",
+  "info": "<em>Geological Society, London, Special Publications</em>, vol. 215, pp. 61-68, Geological Society of London, 2003.",
   "doi": "10.1144/gsl.sp.2003.215.01.06",
   "link": null,
   "abstract": "Microfocus X-ray computed tomography (μCT) was used as a tool to determine the apertures of a fracture in a cylindrical sample of crinoidal limestone. After scanning, artefacts were removed from the images. Phantom objects were used to establish a calibration relationship between real fracture apertures and fracture aperture measurements on the μCT images. The performance of different procedures for quantitative fracture determination was examined. The calibration relationship was then used to determine the fracture apertures in a naturally fractured sample. A comparison of the μCT technique and a microscope technique shows a good agreement between their results."
